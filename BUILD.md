@@ -1,6 +1,6 @@
 # Build targets
 
-GitHub Actions의 `macos-14` runner에서 `Bookminal-macos-arm64.tar.gz`를 생성합니다. 이 artifact는 현재 Python BOOKMINAL을 PyInstaller로 묶은 **macOS arm64 Mach-O**입니다.
+GitHub Actions의 공개 저장소용 Apple Silicon `macos-15` runner에서 `Bookminal-macos-arm64.tar.gz`를 생성합니다. 이 artifact는 현재 Python BOOKMINAL을 PyInstaller로 묶은 **macOS arm64 Mach-O**입니다.
 
 현재 코드만으로는 iOS/a-Shell mini용 Mach-O를 만들 수 없습니다. iOS arm64는 iOS SDK와 네이티브 포팅이 필요합니다. a-Shell은 arm64 네이티브 바이너리 또는 WebAssembly를 실행할 수 있지만, macOS Mach-O를 그대로 실행할 수는 없습니다.
 
