@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "bookminal"
+version = "0.1.0"
+description = "Offline EPUB TUI reader with optional local translation"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+bookminal = "bookminal.cli:main"
+
+[project.optional-dependencies]
+translation = [
+  "onnxruntime>=1.18",
+  "optimum[onnxruntime]>=1.20",
+  "transformers>=4.40,<5",
+  "sentencepiece>=0.2",
+  "torch>=2.0",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
